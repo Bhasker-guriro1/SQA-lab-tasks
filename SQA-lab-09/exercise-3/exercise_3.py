@@ -20,7 +20,7 @@ try:
     last_name.send_keys("Khan")
 
     email = driver.find_element(By.ID, "userEmail")
-    email.send_keys("ali.khan@example.com")
+    email.send_keys("Bhasker-Guriro@example.com")
 
     # Select the Male gender option using its associated label.
     male_label = driver.find_element(By.XPATH, "//label[@for='gender-radio-1']")
